@@ -1,24 +1,7 @@
-Static GitHub Pages site built with plain HTML, CSS, and JavaScript.
+# Arash-Afshar.github.io
 
-Routes:
+This GitHub Pages site now redirects to **[aranite.com](https://aranite.com/)**.
 
-- `/` redirects to `/blog/`
-- `/blog/` lists posts
-- `/blog/<slug>/` renders individual markdown-backed posts
-- `/about/` renders the about page
-
-Content lives under `/content`, shared assets live under `/assets`, and GitHub Pages is configured for raw static hosting via `.nojekyll`.
-
-## IndexNow (Bing / Yandex)
-
-Search engines that support [IndexNow](https://www.indexnow.org/) can be notified when URLs change.
-
-1. The key file at the site root (`2cc0a6c6bcca46c4ac742568ab395919.txt`) must be publicly reachable.
-2. After deploying sitemap updates, submit URLs:
-
-```bash
-node scripts/indexnow-submit.mjs
-```
-
-The script reads `/sitemap.xml`, then POSTs to `https://api.indexnow.org/indexnow`.
-
+Blog posts, interactive demos, and the landing page live in the
+[`aranite-open/webpage`](https://github.com/aranite-open/webpage) repository
+and are published on Cloudflare Pages.
