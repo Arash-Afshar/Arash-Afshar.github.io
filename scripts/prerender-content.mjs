@@ -195,12 +195,15 @@ function ensureSitemapLink(html) {
 }
 
 function ensureFavicon(html) {
+  const icons = `    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/logo192.png">`;
   if (/rel="icon"/i.test(html)) {
-    return html;
+    return html.replace(/(?:\s*<link rel="icon"[^>]*>)+/i, `\n${icons}`);
   }
   return html.replace(
     /<link rel="canonical"[^>]*>/i,
-    (match) => `${match}\n    <link rel="icon" href="/favicon.svg" type="image/svg+xml">`
+    (match) => `${match}\n${icons}`
   );
 }
 
